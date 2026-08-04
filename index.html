@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Site</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: url('images/Websitebackground.jpg') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.55);
+            padding: 25px 20px;
+            backdrop-filter: blur(4px);
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 32px;
+            color: #ffffff;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 0 15px;
+            font-weight: bold;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+
+        nav a:hover {
+            border-color: #ffffff;
+        }
+
+        section {
+            padding: 50px 20px;
+        }
+
+        section h2 {
+            font-size: 32px;
+            color: #ffffff;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+            margin-bottom: 15px;
+        }
+
+        section p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 10px auto;
+            color: #ffffff;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            font-size: 37px;
+            color: #ffffff;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+        }
+
+        .welcome-box {
+            background-color: #696969;
+            color: rgb(253, 253, 253);
+            font-size: 24px;
+            padding: 20px;
+            margin: 30px auto;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 500px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .panel {
+            margin: 30px auto;
+        }
+
+        .intro {
+            font-size: 30px;
+            font-style: italic;
+            color: #ffffff;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 40px auto;
+            max-width: 1100px;
+        }
+
+        .gallery img {
+            width: 320px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.35);
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            display: inline-block;
+            margin: 10px;
+            text-align: center;
+            line-height: 150px;
+            border-radius: 12px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            transition: transform 0.2s ease;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+        }
+
+        #box1 {
+            background-color: lightblue;
+            color: darkblue;
+            font-size: 20px;
+        }
+
+        #box2 {
+            background-color: lightgreen;
+            color: darkgreen;
+            font-size: 14px;
+        }
+
+        .small-images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px auto;
+        }
+
+        .small-images img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .small-images img:hover {
+            transform: scale(1.08);
+        }
+
+
+        .github-btn-wrapper {
+            margin: 30px auto 10px auto;
+        }
+
+        .github-btn {
+            display: inline-block;
+            width: 250px;
+            height: 70px;
+            background-image: url('images/github-icon.png');
+            background-size: cover;
+            background-position: center; 
+            background-repeat: no-repeat;
+            color: white;
+            font-size: 20px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.3s ease;
+            letter-spacing: 0.5px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+            padding: 0 20px;
+        }
+
+        .github-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            filter: brightness(1.1);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+
+        .github-btn:active {
+            transform: scale(0.95);
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            padding: 20px;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Personal Site</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a 16 year old student who loves coding and exploring new technologies. I also love to build tiny cars out of matchsticks!</p>
+    </section>
+
+    <section id="projects">
+        <h2>My Hobbies</h2>
+        <p>These are a collection of my favorite hobbies.</p>
+    </section>
+
+    <section id="destinations">
+        <h1>I have a ton of interesting and fun hobbies</h1>
+
+        <p>Outside of coding, I enjoy exploring new places and trying different activities.
+            Such hobbies include hiking, photography, and traveling to unique destinations around the world.
+        </p>
+
+        <div class="welcome-box">
+            These are the places I wish to visit in the future, and also seeing a jellyfish!
+        </div>
+
+        <div class="panel">
+            <div class="intro">
+                Jack's First Website :3
+            </div>
+        </div>
+
+
+        <div class="github-btn-wrapper">
+            <a href="https://github.com/Chz3nex" target="_blank" class="github-btn">
+               my github :3 
+            </a>
+        </div>
+
+        <div class="gallery">
+            <img src="images/pic1.jpg" alt="image">
+            <img src="images/pic2.jpg" alt="image">
+            <img src="images/pic3.jpg" alt="image">
+        </div>
+
+        <div class="small-images">
+            <img src="images/pic5.jpg" alt="image">
+            <img src="images/pic4.jpg" alt="image">
+        </div>
+    </section>
+
+    <footer>
+        &copy; Jacks Website.
+    </footer>
+
+</body>
+</html>
